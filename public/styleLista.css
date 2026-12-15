@@ -1,0 +1,182 @@
+@import url('style.css');
+
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--size-primary);
+    background-color: var(--bg-body);
+    height: 100vh;
+}
+
+.container__principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: var(--font-primary);
+    font-size: var(--size-primary);
+    height: 100%;
+    align-items: center;
+}
+
+.container__lista {
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background-color: var(--bg-primary);
+    width: 30%;
+    height: 50%;
+    border-radius: .5rem;
+    padding: 2rem;
+}
+
+.titulo__lista {
+    font-size: var(--size-title);
+}
+
+.formulario__lista {
+    display: flex;
+    flex-direction: column;
+    row-gap: 1rem;
+    width: 100%;
+}
+
+
+.btn__adicionar {
+    border-radius: 100px 100px;
+    background-color: var(--color-add);
+    border: none;
+    color: var(--color-primary);
+    width: 25px;
+    height: 25px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.texto {
+    display: flex;
+    background-color: var(--color-primary);
+    justify-content: space-between;
+
+
+}
+
+
+
+.texto__tarefa {
+    border: none;
+    outline: none;
+    background: transparent;
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+
+.container__tarefa {
+    display: flex;
+    background-color: var(--color-primary);
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.bemVindo {
+    color: var(--color-primary);
+    margin: 0 auto 80px 80px;
+    font-family: var(--font-secundary);
+    font-size: var(--size-secundary);
+}
+
+.checkbox {
+    cursor: pointer;
+}
+
+.editar {
+    background-color: var(--color-add);
+    -webkit-mask-image: url("./assets/pen-solid.svg");
+    mask-image: url("./assets/pen-solid.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+
+}
+
+.apagar {
+    background-color: var(--color-add);
+    -webkit-mask-image: url("./assets/trash-can-regular.svg");
+    mask-image: url("./assets/trash-can-regular.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.apagar:hover {
+    background-color: red;
+}
+
+.leftLabel {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.rigthLabel {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.texto__checkbox {
+    border: none;
+}
+
+.texto__checkbox:focus-visible {
+    outline: none;
+}
+
+@media screen and (max-width:1459px) {
+    .container__lista {
+        width: 40%;
+    }
+}
+
+@media screen and (max-width:1095px) {
+    .container__lista {
+        width: 50%;
+    }
+}
+
+@media screen and (max-width:875px) {
+    .container__lista {
+        width: 60%;
+    }
+}
+
+@media screen and (max-width:730px) {
+    .container__lista {
+        width: 80%;
+    }
+}
+
+@media screen and (max-width:425px) {
+    .bemVindo {
+        font-size: var(--size-primary);
+        margin: 0 0 80px 0;
+        text-align: center;
+    }
+
+    .container__lista {
+        width: 90%;
+    }
+
+    .titulo__lista {
+        font-size: var(--size-secundary);
+    }
+}
