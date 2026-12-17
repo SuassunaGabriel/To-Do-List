@@ -4,7 +4,7 @@ import tarefas from "./tarefasRoutes.js";
 
 
 const routes = (app) => {
-    app.route("/").get((req, res) => res.status(200).send("Usuario ok"));
+    app.route("/").get((req, res) => res.redirect("/login.html"));
 
     app.use(express.json(), usuarios, tarefas);
 };
