@@ -32,7 +32,7 @@ formulario.addEventListener("submit", async (evento) => {
 
     try {
         //ENVIANDO PARA O BANCO
-        const resposta = await fetch("http://localhost:3000/usuarios", {
+        const resposta = await fetch("/usuarios", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json"

@@ -17,7 +17,7 @@ formulario.addEventListener("submit", async (evento) => {
     const textoEnviado = { nome: document.querySelector("#texto").value };
 
     try {
-        const resposta = await fetch("http://localhost:3000/index", {
+        const resposta = await fetch("/index", {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",

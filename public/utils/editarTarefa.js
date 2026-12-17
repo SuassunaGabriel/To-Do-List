@@ -8,7 +8,7 @@ async function editarTarefa(textoTarefa, id, tarefaConcluida) {
 
     try {
 
-        const textoEnviado = await fetch("http://localhost:3000/index", {
+        const textoEnviado = await fetch("/index", {
             method: "PUT",
             headers: {
                 "Content-Type": "application/json",

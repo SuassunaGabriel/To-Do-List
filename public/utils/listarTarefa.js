@@ -5,7 +5,7 @@ async function listarTarefas() {
 
     const formulario = document.querySelector(".formulario__lista");
     try {
-        const resposta = await fetch("http://localhost:3000/index", {
+        const resposta = await fetch("/index", {
             method: "GET",
             headers: {
                 //bearer indica o esquema de autenticação que estou usando

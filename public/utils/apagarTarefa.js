@@ -6,7 +6,7 @@ async function apagarTarefa(id) {
     try {
 
         // eslint-disable-next-line no-unused-vars
-        const tarefaApagada = await fetch("http://localhost:3000/index", {
+        const tarefaApagada = await fetch("/index", {
             method: "DELETE",
             headers: {
                 "Content-Type": "application/json",
