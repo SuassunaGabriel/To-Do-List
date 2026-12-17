@@ -1,8 +1,8 @@
 import express from "express";
-import connection from "../config/dbConnect.js";
-import routes from "../src/routes/index.js";
+import connection from "./config/dbConnect.js";
+import routes from "./src/routes/index.js";
 import cors from "cors";
-import tratamentoDeErros from "../src/middlewares/tratamentDeErros.js";
+import tratamentoDeErros from "./src/middlewares/tratamentDeErros.js";
 
 
 
